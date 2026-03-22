@@ -1,0 +1,15 @@
+BASE_URL = "https://stellarburgers.education-services.ru"
+
+MAIN_PAGE_URL = f"{BASE_URL}/"
+LOGIN_PAGE_URL = f"{BASE_URL}/login"
+FORGOT_PASSWORD_PAGE_URL = f"{BASE_URL}/forgot-password"
+RESET_PASSWORD_PAGE_URL = f"{BASE_URL}/reset"
+ACCOUNT_PAGE_URL = f"{BASE_URL}/account"
+ACCOUNT_PROFILE_PAGE_URL = f"{ACCOUNT_PAGE_URL}/profile"
+ACCOUNT_ORDER_HISTORY_PAGE_URL = f"{ACCOUNT_PAGE_URL}/order-history"
+FEED_PAGE_URL = f"{BASE_URL}/feed"
+
+AUTH_API_URL = f"{BASE_URL}/api/auth"
+REGISTER_API_URL = f"{AUTH_API_URL}/register"
+USER_API_URL = f"{AUTH_API_URL}/user"
+LOGIN_API_URL = f"{AUTH_API_URL}/login"
